@@ -175,3 +175,8 @@ footer {
 .delete-btn:hover {
   background-color: #ffebee;
 }
+
+.participants-list li span {
+  word-break: break-all;
+  margin-right: 8px;
+}

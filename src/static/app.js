@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <p><strong>Schedule:</strong> ${details.schedule}</p>
           <p><strong>Availability:</strong> ${spotsLeft} spots left</p>
           <div class="participants-section">
-            <p><strong>Participants:</strong></p>
+            <p><strong>Participants (${details.participants.length}):</strong></p>
             <ul class="participants-list">${participantsHtml}</ul>
           </div>
         `;
