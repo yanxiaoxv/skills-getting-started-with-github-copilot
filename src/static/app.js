@@ -1,4 +1,5 @@
 // Mergington High School Activities - frontend logic
+// Activity cards show the list of signed-up participants, each with an unregister button.
 document.addEventListener("DOMContentLoaded", () => {
   const activitiesList = document.getElementById("activities-list");
   const activitySelect = document.getElementById("activity");
