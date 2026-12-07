@@ -1,3 +1,4 @@
+// Mergington High School Activities - frontend logic
 document.addEventListener("DOMContentLoaded", () => {
   const activitiesList = document.getElementById("activities-list");
   const activitySelect = document.getElementById("activity");
