@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 (participant) => `
               <li>
                 <span>${participant}</span>
-                <button class="delete-btn" title="Unregister ${participant}" onclick="unregisterParticipant('${name}', '${participant}')">&#x2715;</button>
+                <button class="delete-btn" title="Unregister participant ${participant}" onclick="unregisterParticipant('${name}', '${participant}')">&#x2715;</button>
               </li>`
               )
               .join("")
