@@ -131,3 +131,5 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initialize app
   fetchActivities();
 });
+
+// Refresh the activity list after unregistering a participant.

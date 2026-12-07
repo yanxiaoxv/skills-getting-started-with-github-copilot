@@ -182,3 +182,5 @@ footer {
 }
 
 /* Participants section inside each activity card: bulleted emails are replaced by rows with a delete icon */
+
+/* Keep participant rows tidy on narrow screens. */
