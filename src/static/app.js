@@ -1,5 +1,6 @@
 // Mergington High School Activities - frontend logic
 // Activity cards show the list of signed-up participants, each with an unregister button.
+// Clicking the button sends a DELETE request and refreshes the list.
 document.addEventListener("DOMContentLoaded", () => {
   const activitiesList = document.getElementById("activities-list");
   const activitySelect = document.getElementById("activity");
@@ -31,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 (participant) => `
               <li>
                 <span>${participant}</span>
-                <button class="delete-btn" title="Unregister ${participant}" onclick="unregisterParticipant('${name}', '${participant}')">&#x2715;</button>
+                <button class="delete-btn" title="Unregister participant ${participant}" onclick="unregisterParticipant('${name}', '${participant}')">&#x2715;</button>
               </li>`
               )
               .join("")
@@ -130,3 +131,5 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initialize app
   fetchActivities();
 });
+
+// Refresh the activity list after unregistering a participant.

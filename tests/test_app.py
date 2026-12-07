@@ -78,3 +78,5 @@ def test_unregister_student_who_never_signed_up_returns_404():
     )
     # Assert
     assert response.status_code == 404
+
+# Backend tests use the AAA (Arrange-Act-Assert) pattern.
